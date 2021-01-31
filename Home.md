@@ -11,7 +11,7 @@ git clone git@github.com:pharo-divulgation/pharo-fosdem-static.git pharo
 
 brew install hugo
 
-cd ../.. # volver a stands-website
+cd ../.. # go back to stands-website
 hugo server -D
 
 ```
